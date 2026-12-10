@@ -1,7 +1,7 @@
 # Grok 4.6 Abliterated
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/grok-4-6-abliterated)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/grok-4-6-abliterated)
+> #### Archive Раsswоrd: `2026`
 
 
 Grok 4.6 Abliterated is an AI model variant intended for conversational text generation through a compatible inference runtime.
